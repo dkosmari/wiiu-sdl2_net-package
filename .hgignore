@@ -1,0 +1,12 @@
+syntax: glob
+
+*~
+*.zst
+*.zst.sig
+src
+pkg
+SDL_net
+*.tar.gz
+
+SDL2_net-2.2.0-ori
+SDL2_net-2.2.0-wiiu
