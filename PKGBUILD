@@ -1,6 +1,8 @@
 _pkgname=SDL_net
 _branch=wiiu-release-2.2.x
-pkgname=wiiu-sdl2_net
+pkgname=wiiu-sdl2_net-dkosmari
+conflicts=("wiiu-sdl2_net")
+provides=("wiiu-sdl2_net")
 pkgver=2.2.0.r8.ga25b87d
 pkgrel=1
 pkgdesc="SDL2 portable network library."
